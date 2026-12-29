@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BookMyShow" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bms_red</item>
+        <item name="colorPrimaryDark">@color/bms_navy_dark</item>
+        <item name="colorSecondary">@color/bms_navy</item>
+        <item name="android:windowBackground">@color/bms_bg</item>
+        <item name="android:statusBarColor">@color/bms_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

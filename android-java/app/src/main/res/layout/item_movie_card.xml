@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="136dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="136dp"
+        android:layout_height="196dp"
+        android:background="@drawable/bg_card"
+        android:clipToOutline="true">
+
+        <com.madproject.bookmyshow.ui.PosterArtView
+            android:id="@+id/posterView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TextView
+            android:id="@+id/tvRatingBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#E6000000"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="5dp"
+            android:text="★ 9.2/10"
+            android:textColor="@color/bms_white"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:maxLines="2"
+        android:text="Movie Title"
+        android:textColor="@color/bms_navy_dark"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:text="Sci-Fi / Drama"
+        android:textColor="@color/bms_text_secondary"
+        android:textSize="11sp" />
+</LinearLayout>

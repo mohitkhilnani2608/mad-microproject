@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bms_red">#D7193F</color>
+    <color name="bms_red_dark">#B91435</color>
+    <color name="bms_red_soft">#FFF0F2</color>
+    <color name="bms_secondary">#F0445E</color>
+    <color name="bms_navy">#171717</color>
+    <color name="bms_navy_dark">#111113</color>
+    <color name="bms_charcoal">#171717</color>
+    <color name="bms_bg">#FFFFFF</color>
+    <color name="bms_bg_secondary">#F7F7F8</color>
+    <color name="bms_white">#FFFFFF</color>
+    <color name="bms_border">#E8E8EC</color>
+    <color name="bms_text">#171717</color>
+    <color name="bms_text_secondary">#66666F</color>
+    <color name="bms_muted">#8B8B96</color>
+    <color name="bms_green">#1EA83C</color>
+    <color name="bms_green_soft">#ECFDF3</color>
+    <color name="bms_orange">#FF6B00</color>
+    <color name="bms_gold">#FDE68A</color>
+    <color name="bms_ad_blue">#1E3A8A</color>
+</resources>

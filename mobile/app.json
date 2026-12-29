@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "BookMyShow",
+    "slug": "bookmyshow-mad-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F84464",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.madproject.bookmyshowclone"
+    },
+    "android": {
+      "package": "com.madproject.bookmyshowclone",
+      "adaptiveIcon": {
+        "backgroundColor": "#F84464"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow BookMyShow to pick a profile photo for secure server upload."
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-status-bar"
+    ]
+  }
+}
